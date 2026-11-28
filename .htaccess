@@ -1,0 +1,25 @@
+# Canonical host: https://www.shaficonsultancy.com
+#
+# The site was answering on both www.shaficonsultancy.com and the bare
+# shaficonsultancy.com with a 200, so search engines had to crawl every URL
+# twice to work out which one to keep. These rules send everything to the www
+# host over https in a single 301.
+#
+# To undo: delete this file and redeploy.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Plain http -> https. Checks the proxied signal as well as the direct one,
+  # so this does not loop where TLS is terminated upstream.
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://www.shaficonsultancy.com%{REQUEST_URI} [R=301,L]
+
+  # Any other hostname (bare domain, free *.hostingersite.com subdomain) -> www
+  RewriteCond %{HTTP_HOST} !^www\.shaficonsultancy\.com$ [NC]
+  RewriteRule ^ https://www.shaficonsultancy.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# Serve the site's own 404 page rather than the host's default
+ErrorDocument 404 /404.html
