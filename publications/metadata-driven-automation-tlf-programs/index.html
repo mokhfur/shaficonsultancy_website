@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meta-data Driven Automation of TLF Programs</title>
+<meta name="description" content="PhUSE SDE Basel 2017: driving TLF and ADaM program generation from structured meta-data, so the shells, macros and SAS programs stay standard.">
+<link rel="canonical" href="https://www.shaficonsultancy.com/publications/metadata-driven-automation-tlf-programs/"><meta property="og:type" content="article"><meta property="og:site_name" content="Shafi Consultancy"><meta property="og:title" content="Meta-data Driven Automation of TLF Programs | Shafi Consultancy"><meta property="og:description" content="PhUSE SDE Basel 2017: driving TLF and ADaM program generation from structured meta-data, so the shells, macros and SAS programs stay standard."><meta property="og:url" content="https://www.shaficonsultancy.com/publications/metadata-driven-automation-tlf-programs/"><meta property="og:image" content="https://www.shaficonsultancy.com/assets/img/og-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Meta-data Driven Automation of TLF Programs | Shafi Consultancy"><meta name="twitter:description" content="PhUSE SDE Basel 2017: driving TLF and ADaM program generation from structured meta-data, so the shells, macros and SAS programs stay standard."><meta name="twitter:image" content="https://www.shaficonsultancy.com/assets/img/og-share.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"></noscript>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css?v=20261122">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.shaficonsultancy.com/"},{"@type":"ListItem","position":2,"name":"Publications","item":"https://www.shaficonsultancy.com/publications/"},{"@type":"ListItem","position":3,"name":"Meta-data Driven Automation of TLF Programs","item":"https://www.shaficonsultancy.com/publications/metadata-driven-automation-tlf-programs/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Article","ScholarlyArticle"],"headline":"Meta-data Driven Automation of TLF Programs","name":"Meta-data Driven Automation of TLF Programs","description":"PhUSE SDE Basel 2017: driving TLF and ADaM program generation from structured meta-data, so the shells, macros and SAS programs stay standard.","inLanguage":"en","url":"https://www.shaficonsultancy.com/publications/metadata-driven-automation-tlf-programs/","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.shaficonsultancy.com/publications/metadata-driven-automation-tlf-programs/"},"author":[{"@type":"Person","name":"Rafi Rahi","affiliation":{"@type":"Organization","name":"Shafi Consultancy Limited"}}],"publisher":{"@type":"Organization","name":"Shafi Consultancy Limited","url":"https://www.shaficonsultancy.com/","logo":{"@type":"ImageObject","url":"https://www.shaficonsultancy.com/assets/img/96f5eb0570.png"}},"datePublished":"2017-05-16","image":["https://www.shaficonsultancy.com/assets/img/og-share.png","https://www.shaficonsultancy.com/assets/img/tlf-summary.png"],"associatedMedia":{"@type":"MediaObject","name":"Meta-data Driven Automation of TLF Programs (slides, PDF)","encodingFormat":"application/pdf","contentUrl":"https://www.shaficonsultancy.com/docs/Metadata_driven_Automation_of_TLF_Programs.pdf"},"publication":{"@type":"PublicationEvent","name":"PhUSE Single Day Event (SDE), Basel 2017","startDate":"2017-05-16","location":{"@type":"Place","name":"Basel, Switzerland"}},"keywords":"metadata driven automation, TLF programs, tables listings and figures, ADaM, SDTM, SAS macros, standard table shells, Good Programming Practice, auto-generated programs","isPartOf":{"@type":"WebSite","name":"Shafi Consultancy","url":"https://www.shaficonsultancy.com/"}}</script>
+</head>
+<body>
+<header><div class="w">
+<a href="/" aria-label="Shafi Consultancy home"><img src="/assets/img/96f5eb0570.png" alt="Shafi Consultancy"></a>
+<nav id="mnav"><div class="dd"><a href="/#services">Services</a><div class="sub"><a href="/statistical-programming/">Statistical Programming</a><a href="/cdisc/">CDISC Implementation</a><a href="/nonmem/">PK/PD and NONMEM</a><a href="/training-and-knowledge-transfer/">Training &amp; Knowledge Transfer</a><a href="/validation-and-qc/">Validation and QC</a><a href="/statistical-programming-resourcing-support/">Programming Resourcing &amp; Support</a></div></div><div class="dd"><a href="/About_Shafi_Consultancy/">About Us</a><div class="sub"><a href="/About_Shafi_Consultancy/">About Us</a><a href="/About_Shafi_Consultancy/#team">Management Team</a></div></div><a href="/careers/">Careers</a><div class="dd"><a href="/#resources">Resources</a><div class="sub"><a href="/publications/">Publications</a><a href="/good-programming-practice-guide/">Good Programming Practice Guide</a><a href="/blog/">Articles/Blogs</a><a href="/programming-resources/">Programming resource</a></div></div><a href="/#contact-us">Contact Us</a><a class="btn" href="/#contact-us" data-open="">Request a proposal</a></nav>
+<button type="button" class="mt" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button></div></header>
+<main id="pub">
+<section class="nmh" style="padding-bottom:32px"><div class="w"><p style="margin-bottom:18px"><a class="bk" href="/publications/">Back to Publications</a></p><h1 style="font-size:clamp(1.9rem,3.6vw,2.7rem);max-width:900px">Meta-data Driven Automation of TLF Programs</h1><p style="margin:10px 0 0;color:var(--mid)">PhUSE SDE, Basel 2017 &middot; By Rafi Rahi, Shafi Consultancy Limited</p><div class="ctarow"><div class="cta"><a class="btn" href="/docs/Metadata_driven_Automation_of_TLF_Programs.pdf" download>Download slides</a></div><div class="shr" role="group" aria-label="Share this publication"><span class="shl">Share</span><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.shaficonsultancy.com%2Fpublications%2Fmetadata-driven-automation-tlf-programs%2F" target="_blank" rel="noopener" aria-label="Share on LinkedIn" title="Share on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 3.500a2 2 0 100 4 2 2 0 000-4zM2 9h3v12H2zM8 9h3v1.700c.7-1.200 2-2 3.700-2 3.200 0 4.300 2 4.300 5.300V21h-3v-6c0-1.700-.6-2.800-2.100-2.800S11 13.300 11 15v6H8z"></path></svg></a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.shaficonsultancy.com%2Fpublications%2Fmetadata-driven-automation-tlf-programs%2F" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Share on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.500c0-.8.3-1.200 1.300-1.200H17V2h-2.700C11.400 2 10 3.700 10 6.200V8H7.500v3.300H10V22h4V11.300h2.700L17 8z"></path></svg></a><a href="https://x.com/intent/post?url=https%3A%2F%2Fwww.shaficonsultancy.com%2Fpublications%2Fmetadata-driven-automation-tlf-programs%2F&amp;text=Meta-data%20Driven%20Automation%20of%20TLF%20Programs" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.800 3h3.100l-6.800 7.700L22 21h-6.200l-4.900-6.400L5.300 21H2.200l7.300-8.300L2 3h6.400l4.400 5.800zm-1.100 16.200h1.700L7.400 4.700H5.600z"></path></svg></a><a href="mailto:?subject=Meta-data%20Driven%20Automation%20of%20TLF%20Programs&amp;body=Have%20a%20look%20at%20this%20Shafi%20Consultancy%20publication%3A%20https%3A//www.shaficonsultancy.com/publications/metadata-driven-automation-tlf-programs/" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" class="st"><path d="M3 6h18v12H3zM3 7l9 7 9-7"></path></svg></a><button type="button" id="shcopy" aria-label="Copy link" title="Copy link" data-url="https://www.shaficonsultancy.com/publications/metadata-driven-automation-tlf-programs/"><svg viewBox="0 0 24 24" aria-hidden="true" class="st"><path d="M10 14a4 4 0 005.700 0l3-3a4 4 0 00-5.700-5.700l-1 1M14 10a4 4 0 00-5.700 0l-3 3a4 4 0 005.700 5.700l1-1"></path></svg></button><span class="shm" id="shmsg" role="status" aria-live="polite"></span></div></div></div></section>
+<section style="padding:0 0 72px"><div class="w"><article class="art">
+<div class="abs"><span class="lbl">Outline</span><ul>
+<li>Introduction</li>
+<li>Essential requirements for automation</li>
+<li>How automation can be implemented</li>
+<li>How automation can add benefit</li>
+<li>Summary</li>
+</ul></div>
+
+<h2>Introduction</h2>
+<ul>
+<li>As programmers we are all really busy
+<ul><li>Number of TLFs are increasing</li><li>Timelines are reducing</li></ul></li>
+<li>How can we reduce the burden on programming resource?
+<ul><li>Reduce the number of outputs?</li><li>Increase resource?</li></ul></li>
+<li>We need to work SMARTER!
+<ul><li>Define standards</li><li>Automate</li></ul></li>
+</ul>
+
+<h2>Essential requirements for automation</h2>
+<ul>
+<li><b>Standards</b>
+<ul>
+<li><b>Input:</b> Data &ndash; SDTM/ADaM</li>
+<li><b>Output:</b> TLF &ndash; Standard table shells</li>
+<li><b>Process:</b> Standard macros for each TLF shell</li>
+</ul></li>
+<li><b>Meta-data</b>
+<ul><li>Structured data used to map the flow of data: input &rarr; process &rarr; output</li></ul></li>
+</ul>
+
+<h2>Current process</h2>
+<style>
+.tfl{margin:1.6em 0 2.2em}
+.tfl-row{display:flex;gap:16px;align-items:stretch}
+.tfl-box{flex:1;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:6px;padding:14px 16px;background:var(--alt);text-align:center}
+.tfl-box b{display:block;font:600 .82rem/1.3 var(--sans);letter-spacing:.06em;color:var(--ink)}
+.tfl-box span{display:block;margin-top:7px;font:400 .88rem/1.5 var(--sans);color:var(--mid)}
+.tfl-ar{display:block;text-align:center;color:var(--red);font-size:1.5rem;line-height:1;margin:11px 0}
+.tfl-h{display:flex;align-items:stretch;gap:12px}
+.tfl-h .tfl-sa{color:var(--red);font-size:1.5rem;line-height:1;flex:0 0 auto;align-self:center}
+@media(max-width:700px){.tfl-row{flex-direction:column}.tfl-h .tfl-sa{transform:rotate(90deg);align-self:center}}
+</style>
+<div class="tfl">
+<div class="tfl-row">
+<div class="tfl-box"><b>SAP</b></div>
+<div class="tfl-box"><b>TECHNICAL SAP</b></div>
+<div class="tfl-box"><b>TABLE SHELLS</b></div>
+</div>
+<span class="tfl-ar" aria-hidden="true">&darr;</span>
+<div class="tfl-row tfl-h">
+<div class="tfl-box"><b>SDTM DATA</b></div>
+<span class="tfl-sa" aria-hidden="true">&rarr;</span>
+<div class="tfl-box"><b>ADaM DATA</b></div>
+</div>
+<span class="tfl-ar" aria-hidden="true">&darr;</span>
+<div class="tfl-row tfl-h">
+<div class="tfl-box"><b>SAS PROGRAMS</b><span>Written for each output</span></div>
+<span class="tfl-sa" aria-hidden="true">&rarr;</span>
+<div class="tfl-box"><b>TABLES, LISTINGS &amp; FIGURES</b></div>
+</div>
+</div>
+<p>The SAP, technical SAP and table shells feed the ADaM data; SDTM and ADaM data and the table shells then feed the SAS programs, which produce the tables, listings and figures. The meta-data behind it is held in a spreadsheet:</p>
+<figure class="fg"><img src="/assets/img/tlf-metadata-spreadsheet.png" alt="Spreadsheet of TLF meta-data with columns for tlfnum, title, pgmloc, pgmname, outno, outloc and outname, listing entries such as 1.2.1.1 Demographic data - TS produced by demo.sas as output T1" width="1400" height="392" loading="lazy" decoding="async"><figcaption>The meta-data behind the current process: output number, title, program location and name, and output location and name.</figcaption></figure>
+
+<h2>How automation can be implemented</h2>
+<p>A list of TLFs drives the shells, and a standard SAS macro for each shell produces the programs:</p>
+<div class="tfl">
+<div class="tfl-row tfl-h">
+<div class="tfl-box"><b>LIST OF TLFs</b><span>Type, number and title of every output</span></div>
+<span class="tfl-sa" aria-hidden="true">&rarr;</span>
+<div class="tfl-box"><b>TABLES, LISTINGS &amp; FIGURES &ndash; SHELLS</b></div>
+</div>
+<span class="tfl-ar" aria-hidden="true">&darr;</span>
+<div class="tfl-row tfl-h">
+<div class="tfl-box"><b>SAS MACRO FOR EACH SHELL</b></div>
+<span class="tfl-sa" aria-hidden="true">&rarr;</span>
+<div class="tfl-box"><b>AUTO-GENERATED TLF PROGRAMS</b></div>
+</div>
+</div>
+<p>The list of TLFs is itself just meta-data:</p>
+<div class="tw"><table>
+<caption>The list of TLFs that drives the shells.</caption>
+<thead><tr><th scope="col">Type</th><th scope="col">tlfnum</th><th scope="col">Title</th></tr></thead>
+<tbody>
+<tr><th scope="row">Table</th><td>1.1.1</td><td>Patient analysis sets and reasons for exclusion &ndash; RS</td></tr>
+<tr><th scope="row">Table</th><td>1.2.1.1</td><td>Demographic data &ndash; TS</td></tr>
+<tr><th scope="row">Table</th><td>1.2.1.2</td><td>Demographic data &ndash; FAS</td></tr>
+<tr><th scope="row">Table</th><td>1.2.1.3</td><td>Concomitant diagnoses by MedDRA SOC and preferred term &ndash; TS</td></tr>
+</tbody>
+</table></div>
+
+<h2>Generating ADaM datasets in the same way</h2>
+<div class="tfl">
+<div class="tfl-row tfl-h">
+<div class="tfl-box"><b>LIST OF ADaM DATASETS</b></div>
+<span class="tfl-sa" aria-hidden="true">&rarr;</span>
+<div class="tfl-box"><b>SAS MACROS FOR TRANSFORMATIONS</b></div>
+</div>
+<span class="tfl-ar" aria-hidden="true">&darr;</span>
+<div class="tfl-row tfl-h">
+<div class="tfl-box"><b>ADaM DEFINITIONS</b></div>
+<span class="tfl-sa" aria-hidden="true">&rarr;</span>
+<div class="tfl-box"><b>SAS PROGRAMS TO GENERATE ADaM DATASETS</b></div>
+</div>
+</div>
+<div class="tw"><table>
+<caption>The list of ADaM datasets, in the same shape as the list of TLFs.</caption>
+<thead><tr><th scope="col">Type</th><th scope="col">tlfnum</th><th scope="col">Title</th></tr></thead>
+<tbody>
+<tr><th scope="row">Dataset</th><td>1.1.1</td><td>ADSL</td></tr>
+<tr><th scope="row">Dataset</th><td>1.1.2</td><td>ADAE</td></tr>
+<tr><th scope="row">Dataset</th><td>1.1.3</td><td>ADCM</td></tr>
+<tr><th scope="row">Dataset</th><td>1.1.4</td><td>ADLB</td></tr>
+</tbody>
+</table></div>
+
+<h2>Excel is often used to capture TLF meta-data</h2>
+<figure class="fg"><img src="/assets/img/tlf-excel-metadata.png" alt="Three Excel tables of TLF meta-data: the list of outputs by type, number and title; the program and output locations and names for each; and the shell name with its macro parameters such as pop=%STR(TRTFL='Y')" width="1400" height="808" loading="lazy" decoding="async"><figcaption>Meta-data captured in Excel: the outputs, where their programs and outputs live, and the parameters each shell macro is called with.</figcaption></figure>
+
+<h2>Store all the meta-data into a system</h2>
+<figure class="fg"><img src="/assets/img/tlf-metadata-system.png" alt="Screen of the meta-data system showing study name and selected table summary, counts by status for programs and outputs, and an expandable tree of numbered outputs" width="1400" height="808" loading="lazy" decoding="async"><figcaption>The same meta-data held in a system rather than a spreadsheet, with status tracked per output.</figcaption></figure>
+
+<h2>Auto-generated programs &ndash; follow GPP</h2>
+<figure class="fg"><img src="/assets/img/tlf-auto-generated-program.png" alt="An auto-generated SAS program: a standard header giving study, program name, programmer, description, user requirements, SAS version and revision history, then commented blocks calling the sh_dem1 macro for output T1 and T2, and an end of program marker" width="1400" height="808" loading="lazy" decoding="async"><figcaption>An auto-generated program: standard header, one commented macro call per output, end-of-program marker.</figcaption></figure>
+
+<h2>Search meta-data for historical tables</h2>
+<figure class="fg"><img src="/assets/img/tlf-search-historical.png" alt="Search screen for historical tables, with filters for study, phase and output type, a list of matching tables across studies, and a preview window showing the selected output" width="1400" height="808" loading="lazy" decoding="async"><figcaption>Searching earlier studies for a table that has already been produced, with a preview of the output.</figcaption></figure>
+
+<h2>How automation can add benefit</h2>
+<ul>
+<li>The system is designed to enforce standards:
+<ul>
+<li>Standard TLF shells</li>
+<li>Standard macros</li>
+<li>SAS programs follow Good Programming Practices</li>
+<li>SAS programs are easy to read for FDA reviewers</li>
+</ul></li>
+<li>Automation will give programmers time to do more interesting programming and check to raise quality</li>
+<li>Automation is NOT there to reduce the role of programmers or to reduce the size of programming groups</li>
+</ul>
+
+<h2>Summary</h2>
+<figure class="fg"><img src="/assets/img/tlf-summary.png" alt="Summary diagram: Excel meta-data for TLFs and shells feeds a database, which drives displaying current summary status, displaying titles in an informative format, auto-generating and submitting programs, developing programs interactively in SAS, setting program status to validated with automatic change on code edits, and searching historical programs and output, all using company, therapeutic area and project standards" width="1400" height="885" loading="lazy" decoding="async"><figcaption>The whole picture: meta-data into a database, and everything the database then drives.</figcaption></figure>
+
+<details class="pdfbox"><summary>Read the original slides (PDF)</summary>
+<p class="pdfacts"><a class="btn" href="/docs/Metadata_driven_Automation_of_TLF_Programs.pdf" download>Download slides</a><a class="btn o" href="/docs/Metadata_driven_Automation_of_TLF_Programs.pdf" target="_blank" rel="noopener">Open in a new tab</a><span class="pdfnote">14 slides</span></p>
+<object data="/docs/Metadata_driven_Automation_of_TLF_Programs.pdf#view=FitH" type="application/pdf"><p>Your browser cannot display the slides here. Use the Download slides button above, or <a href="/docs/Metadata_driven_Automation_of_TLF_Programs.pdf" target="_blank" rel="noopener">open them in a new tab</a>.</p></object>
+</details>
+<p class="artcta"><a class="btn" href="/#contact-us" data-open="">Discuss your study with our team</a></p>
+</article></div></section>
+</main>
+<footer><div class="w"><img src="/assets/img/96f5eb0570.png" alt="Shafi Consultancy"><span class="fl">Copyright © 2026 Shafi Consultancy Limited.<br>All rights reserved. Registered in England and Wales No. 4194731<br><a href="/privacy-policy/">Privacy Policy</a> | <a href="/cookie-policy/">Cookie Policy</a></span><div class="soc"><a href="https://www.linkedin.com/company/shafi-consultancy-limited/" target="_blank" rel="noopener" aria-label="Shafi Consultancy on LinkedIn"><svg viewBox="0 0 24 24"><path d="M3.500 3.500a2 2 0 100 4 2 2 0 000-4zM2 9h3v12H2zM8 9h3v1.700c.7-1.200 2-2 3.700-2 3.200 0 4.300 2 4.300 5.300V21h-3v-6c0-1.700-.6-2.800-2.100-2.800S11 13.300 11 15v6H8z"></path></svg></a><a href="https://www.facebook.com/shaficonsultancylimited/" target="_blank" rel="noopener" aria-label="Shafi Consultancy on Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.500c0-.8.3-1.200 1.300-1.200H17V2h-2.700C11.400 2 10 3.700 10 6.200V8H7.500v3.300H10V22h4V11.300h2.700L17 8z"></path></svg></a><a href="https://x.com/Shafi_Consult" target="_blank" rel="noopener" aria-label="Shafi Consultancy on X"><svg viewBox="0 0 24 24"><path d="M17.800 3h3.100l-6.800 7.700L22 21h-6.200l-4.900-6.400L5.300 21H2.200l7.300-8.300L2 3h6.400l4.400 5.800zm-1.100 16.200h1.700L7.400 4.700H5.600z"></path></svg></a></div><a href="https://www.shaficonsultancy.com">www.shaficonsultancy.com</a></div></footer>
+<dialog id="enq" aria-labelledby="enqt">
+<div class="dh"><div><h2 id="enqt" style="font-size:1.7rem">Tell us about your study</h2><p style="margin-top:6px;font-size:.95rem">A member of our management team will reply within one business day.</p></div><button type="button" data-close="" aria-label="Close">×</button></div>
+<form id="enqf"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+<div class="two"><label>Full name<input name="name" required="" autocomplete="name"></label><label>Work email<input name="email" type="email" required="" autocomplete="email"></label></div>
+<div class="two"><label>Company<input name="company" autocomplete="organization"></label><label>I need help with<select name="topic"><option>Statistical programming</option><option>CDISC implementation</option><option>PK/PD and NONMEM</option><option>Training &amp; Knowledge Transfer</option><option>Validation and QC</option><option>Statistical Programming Resourcing &amp; Support</option><option>Something else</option></select></label></div>
+<label>Your query<textarea name="msg" required="" placeholder="Study phase, therapeutic area, timelines, anything useful"></textarea></label>
+<button class="btn" type="submit" style="justify-content:center">Send enquiry</button>
+</form>
+<div id="enqok" hidden="">
+<h3>Almost done: send it by email</h3>
+<p>Your email app should open with this message filled in. If it doesn’t, copy the message below and send it to <a href="mailto:info@shaficonsultancy.com" target="_blank" rel="noopener" style="color:var(--red)">info@shaficonsultancy.com</a>.</p>
+<textarea id="enqtxt" readonly=""></textarea>
+<button class="btn o" type="button" id="enqcopy" style="justify-content:center">Copy message</button>
+</div>
+</dialog>
+<script>(function(){var b=document.getElementById('shcopy');if(!b)return;var m=document.getElementById('shmsg');b.addEventListener('click',function(){var u=b.getAttribute('data-url');function ok(){m.textContent='Link copied';setTimeout(function(){m.textContent=''},2200)}function fb(){var t=document.createElement('textarea');t.value=u;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){m.textContent=u}document.body.removeChild(t)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,fb)}else fb()})})();</script><script src="/assets/site.js?v=20261122" defer></script>
+</body>
+</html>
