@@ -10,6 +10,11 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Retired duplicate. /centralised-risk-based-source-data-verification/ held the
+  # same PhUSE CSS 2012 poster (PP07) as the -poster page, under a second URL.
+  # Absolute target, and placed before the host rules, so this is one hop.
+  RewriteRule ^publications/centralised-risk-based-source-data-verification/?(index\.html)?$ https://www.shaficonsultancy.com/publications/centralised-risk-based-source-data-verification-poster/ [R=301,L]
+
   # Plain http -> https. Checks the proxied signal as well as the direct one,
   # so this does not loop where TLS is terminated upstream.
   RewriteCond %{HTTPS} !=on
