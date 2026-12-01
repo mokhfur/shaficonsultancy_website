@@ -15,6 +15,14 @@
   # Absolute target, and placed before the host rules, so this is one hop.
   RewriteRule ^publications/centralised-risk-based-source-data-verification/?(index\.html)?$ https://www.shaficonsultancy.com/publications/centralised-risk-based-source-data-verification-poster/ [R=301,L]
 
+  # /page/index.html -> /page/. Every page answered on both spellings with a
+  # 200, which is a second URL holding the same content. THE_REQUEST is the
+  # original request line, so the internal lookup that serves index.html for a
+  # directory request does not re-enter this rule and loop. Absolute target,
+  # before the host rules, so this stays one hop.
+  RewriteCond %{THE_REQUEST} \s/+(?:[^?\s]*/)?index\.html[\s?] [NC]
+  RewriteRule ^(.*/)?index\.html$ https://www.shaficonsultancy.com/$1 [R=301,L]
+
   # Plain http -> https. Checks the proxied signal as well as the direct one,
   # so this does not loop where TLS is terminated upstream.
   RewriteCond %{HTTPS} !=on
