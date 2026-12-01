@@ -1,0 +1,17 @@
+# The files in this folder are build sources, not pages for visitors.
+# shafi-consultancy-single-file.html is a copy of every page on the site in one
+# file, so while it was indexable Google had a second URL holding the same text
+# as /publications/ and every other page, with no canonical of its own.
+#
+# noindex takes these files out of search but leaves the URLs working, so any
+# link to the single-file build still opens.
+#
+# Do NOT add "Disallow: /source/" to robots.txt: Google has to be able to fetch
+# these files to see the header below. Blocking the crawl instead would leave
+# anything already indexed stuck there.
+#
+# To undo: delete this file and redeploy.
+
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
